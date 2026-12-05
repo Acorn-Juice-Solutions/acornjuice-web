@@ -16,6 +16,7 @@ features:
     - "Nine languages"
     - "Daily score boards and all-time bests, kept on your headset"
     - "No accounts, no ads and no data collection"
+    - "Submitted to the Meta VR Start Developer Competition 2026"
     - "Early Access on the Meta Horizon Store planned for December 2026"
     - "Support: vrfunferia-support@acornjuice.com"
   es:
@@ -25,6 +26,7 @@ features:
     - "Nueve idiomas"
     - "Tablones diarios y récords de siempre, guardados en tu visor"
     - "Sin cuentas, sin anuncios y sin recogida de datos"
+    - "Presentado a la Meta VR Start Developer Competition 2026"
     - "Acceso anticipado en la Meta Horizon Store previsto para diciembre de 2026"
     - "Soporte: vrfunferia-support@acornjuice.com"
 platforms:

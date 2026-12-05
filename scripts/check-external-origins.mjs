@@ -52,6 +52,7 @@ const LINK = new Set([
   'https://es.linkedin.com',
   'https://www.artstation.com',
   'https://vimeo.com',
+  'https://iosune-goni.itch.io',       // Iosune's itch.io profile (maker card, Person sameAs)
   'https://www.producthunt.com',
   'https://www.aepd.es',               // privacy policy reference
   'https://www.meta.com',              // Meta privacy policy, VR Fun Feria policy

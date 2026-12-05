@@ -105,6 +105,7 @@ const makers = defineCollection({
     linkedin: z.url(),
     github: z.url().optional(),
     artstation: z.url().optional(),
+    itchio: z.url().optional(),
     vimeo: z.url().optional(),
     avatar: z.string().optional(),
     /**

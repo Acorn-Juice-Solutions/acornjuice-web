@@ -104,6 +104,7 @@ function baseNodes(locale: Locale): GraphNode[] {
       'https://www.linkedin.com/in/iosunegoni',
       'https://github.com/Neonexus29',
       'https://www.artstation.com/iosune3d',
+      'https://iosune-goni.itch.io/',
       'https://vimeo.com/120832860',
     ],
   });
