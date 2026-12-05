@@ -39,6 +39,11 @@ const skills = data.skills[locale];
       )
     }
     {
+      data.itchio && (
+        <a href={data.itchio} rel="noopener me" target="_blank">itch.io</a>
+      )
+    }
+    {
       data.vimeo && (
         <a href={data.vimeo} rel="noopener me" target="_blank">Vimeo</a>
       )
