@@ -5,8 +5,8 @@ role:
   en: "Co-founder, Developer & Analyst · PMP"
   es: "Socia, desarrolladora y analista · PMP"
 bio:
-  en: "Full-stack developer with over two decades delivering software for banking, consultancies and public administrations. She develops video games, including VR Fun Feria, the studio's first VR game, submitted to the Meta VR Start Developer Competition 2026, and works in 3D (modelling, texturing, rigging, rendering)."
-  es: "Desarrolladora full-stack con más de dos décadas entregando software para banca, consultoras y administraciones públicas. Desarrolla videojuegos, entre ellos VR Fun Feria, el primer juego de realidad virtual del estudio, presentado a la Meta VR Start Developer Competition 2026, y hace 3D (modelado, texturizado, rigging, renderizado)."
+  en: "Full-stack developer with over two decades delivering software for banking, consultancies and public administrations. She develops video games, including VR Fun Feria, the studio's first VR game, now published on the Meta Horizon Store after being submitted to the Meta VR Start Developer Competition 2026, and works in 3D (modelling, texturing, rigging, rendering)."
+  es: "Desarrolladora full-stack con más de dos décadas entregando software para banca, consultoras y administraciones públicas. Desarrolla videojuegos, entre ellos VR Fun Feria, el primer juego de realidad virtual del estudio, ya publicado en la Meta Horizon Store tras presentarse a la Meta VR Start Developer Competition 2026, y hace 3D (modelado, texturizado, rigging, renderizado)."
 skills:
   en:
     - "Java"
@@ -53,6 +53,7 @@ order: 20
 
 Iosune leads product and does most of the code across Acorn Juice's
 tools. She also develops video games: VR Fun Feria, the studio's first VR
-game, was submitted to the Meta VR Start Developer Competition 2026. She
+game, is now published on the Meta Horizon Store after being submitted to
+the Meta VR Start Developer Competition 2026. She
 models and renders in 3D too — a habit that occasionally leaks into the
 studio's visual identity.

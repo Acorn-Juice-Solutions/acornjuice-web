@@ -8,7 +8,7 @@
 - [SOSNav](https://www.acornjuice.com/products/sosnav/): Mobile utility that shows on-call pharmacies and emergency service locations in Navarra, Spain. iOS and Android.
 - [Sweet Enough](https://www.acornjuice.com/products/sweet-enough/): Minimal home-screen widget for iOS and Android that shows your current blood glucose reading at a glance.
 - [GitHub Download Counter](https://www.acornjuice.com/products/github-counter/): Android home-screen widget that shows the total download count of any public GitHub repository's releases.
-- [VR Fun Feria](https://www.acornjuice.com/products/vr-fun-feria/): A whole funfair played with bare hands on Meta Quest. Coming soon.
+- [VR Fun Feria](https://www.acornjuice.com/products/vr-fun-feria/): A whole funfair played with bare hands on Meta Quest. Available on the Meta Horizon Store.
 - [All products (index)](https://www.acornjuice.com/products/): Full product catalogue.
 
 ## Articles
@@ -16,6 +16,7 @@
 - [Articles (index)](https://www.acornjuice.com/articles/): Long-form pieces on regulation, software supply chain, infrastructure and applied AI, written from practice.
 - [Reporting vulnerabilities under the CRA](https://www.acornjuice.com/articles/cra-vulnerability-reporting/): What the Cyber Resilience Act requires since September 2026, who counts as a manufacturer, and the 24/72-hour and 14-day deadlines.
 - [What a meeting costs](https://www.acornjuice.com/articles/meeting-cost/): What a one-hour meeting costs a Spanish IT company, worked out from public data, and why asynchronous communication makes most alignment meetings unnecessary.
+- [Merry Christmas and a happy 2027](https://www.acornjuice.com/articles/merry-christmas-2026/): Our animated Christmas card in Spanish, Basque and English.
 
 ## Company
 
@@ -38,10 +39,11 @@
 - [SOSNav](https://www.acornjuice.com/es/productos/sosnav/): Farmacias de guardia y servicios de emergencia en Navarra (iOS y Android).
 - [Sweet Enough](https://www.acornjuice.com/es/productos/sweet-enough/): Widget para pantalla de inicio con tu glucosa actual (iOS y Android).
 - [Contador de descargas de GitHub](https://www.acornjuice.com/es/productos/contador-github/): Widget Android con el total de descargas de un repositorio público.
-- [VR Fun Feria](https://www.acornjuice.com/es/productos/vr-fun-feria/): Una feria entera que se juega con las manos en Meta Quest. Próximamente.
+- [VR Fun Feria](https://www.acornjuice.com/es/productos/vr-fun-feria/): Una feria entera que se juega con las manos en Meta Quest. Disponible en la Meta Horizon Store.
 - [Artículos](https://www.acornjuice.com/es/articulos/): Artículos sobre regulación, cadena de suministro, infraestructura e IA aplicada.
 - [Notificar vulnerabilidades bajo el CRA](https://www.acornjuice.com/es/articulos/cra-notificacion-vulnerabilidades/): Qué obliga el Cyber Resilience Act desde septiembre de 2026, a quién alcanza y con qué plazos.
 - [Lo que cuesta una reunión](https://www.acornjuice.com/es/articulos/coste-reuniones/): Cuánto cuesta una reunión de una hora en una empresa TIC española, calculado con datos públicos, y por qué la comunicación asíncrona hace innecesarias la mayoría de las reuniones de alineamiento.
+- [Feliz Navidad y próspero 2027](https://www.acornjuice.com/es/articulos/feliz-navidad-2026/): Nuestra postal animada de Navidad en castellano, euskera e inglés.
 - [Privacidad](https://www.acornjuice.com/es/privacidad/)
 - [Privacidad de VR Fun Feria](https://www.acornjuice.com/es/privacidad/vr-fun-feria/)
 - [Cookies](https://www.acornjuice.com/es/cookies/)

@@ -48,6 +48,7 @@ const urlEntries = Object.entries(data.urls).filter(([, v]) => Boolean(v)) as [
 const urlLabels: Record<string, string> = {
   appStore: 'App Store',
   playStore: 'Google Play',
+  metaQuest: 'Meta Horizon Store',
   website: 'Website',
   github: 'GitHub',
 };
@@ -70,7 +71,12 @@ const productSchemaNode = {
     data.schemaType === 'MobileApplication'
       ? 'MobileApplication'
       : 'SoftwareApplication',
-  url: data.urls.website ?? data.urls.appStore ?? data.urls.github,
+  url:
+    data.urls.website ??
+    data.urls.appStore ??
+    data.urls.playStore ??
+    data.urls.metaQuest ??
+    data.urls.github,
   publisher: { '@id': ORG_ID },
 };
 
@@ -258,7 +264,10 @@ const metaDescription = tagline;
     margin-bottom: var(--space-2);
   }
 
+  /* The h2 above already leaves var(--space-4) below it; margins collapse, so
+     this sets the real gap between "Get it" and the store buttons. */
   .link-buttons {
+    margin-top: var(--space-5);
     display: flex;
     flex-wrap: wrap;
     gap: var(--space-3);
