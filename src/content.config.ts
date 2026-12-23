@@ -57,6 +57,8 @@ const products = defineCollection({
         .object({
           appStore: z.url().optional(),
           playStore: z.url().optional(),
+          /** Meta Horizon Store listing (meta.com/experiences/...). */
+          metaQuest: z.url().optional(),
           website: z.url().optional(),
           github: z.url().optional(),
         })
@@ -80,13 +82,14 @@ const products = defineCollection({
         return Boolean(
           data.urls.appStore ||
             data.urls.playStore ||
+            data.urls.metaQuest ||
             data.urls.website ||
             data.urls.github,
         );
       },
       {
         message:
-          'products require at least one destination URL (appStore, playStore, website or github) unless status is draft or pilot',
+          'products require at least one destination URL (appStore, playStore, metaQuest, website or github) unless status is draft or pilot',
         path: ['urls'],
       },
     ),

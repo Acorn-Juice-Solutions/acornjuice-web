@@ -17,7 +17,7 @@ features:
     - "Daily score boards and all-time bests, kept on your headset"
     - "No accounts, no ads and no data collection"
     - "Submitted to the Meta VR Start Developer Competition 2026"
-    - "Early Access on the Meta Horizon Store planned for December 2026"
+    - "Available on the Meta Horizon Store"
     - "Support: vrfunferia-support@acornjuice.com"
   es:
     - "Doce casetas clásicas, con rondas de un minuto"
@@ -27,23 +27,26 @@ features:
     - "Tablones diarios y récords de siempre, guardados en tu visor"
     - "Sin cuentas, sin anuncios y sin recogida de datos"
     - "Presentado a la Meta VR Start Developer Competition 2026"
-    - "Acceso anticipado en la Meta Horizon Store previsto para diciembre de 2026"
+    - "Disponible en la Meta Horizon Store"
     - "Soporte: vrfunferia-support@acornjuice.com"
 platforms:
   - "meta-quest"
-urls: {}
+urls:
+  metaQuest: "https://www.meta.com/experiences/vr-fun-feria/1357099447494542/"
 privacyPolicy:
   en: "/privacy/vr-fun-feria/"
   es: "/es/privacidad/vr-fun-feria/"
 icon: "/assets/products/vr-fun-feria.png"
 screenshots: []
-status: "draft"
+status: "available"
 schemaType: "SoftwareApplication"
 order: 50
 ---
 
 <!--
-  `draft` shows "Coming soon" on the card and the detail page. When the game is
-  live, add its store link under `urls.website` and set `status: "available"`.
+  Live on the Meta Horizon Store since December 2026. The store link is the
+  locale-neutral URL (no /es-es/, no ?require_login=true) so each visitor gets
+  Meta's page in their own language. Meta uses /experiences/ for every app,
+  games included: that path is not ours to choose.
   The privacy page must stay at the URL registered in the Meta Dashboard.
 -->
