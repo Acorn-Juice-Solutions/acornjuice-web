@@ -23,16 +23,20 @@ const ROOT = fileURLToPath(new URL('..', import.meta.url));
  * sorted so the output is stable; [] when the collection does not exist.
  */
 function collectionEntries(root, collection) {
-  let names;
-  try {
-    names = readdirSync(join(root, 'src', 'content', collection));
-  } catch {
-    return [];
+  function walk(dir) {
+    let entries;
+    try {
+      entries = readdirSync(join(root, dir), { withFileTypes: true });
+    } catch {
+      return [];
+    }
+    return entries.flatMap((entry) => {
+      const path = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) return walk(path);
+      return entry.isFile() && entry.name.endsWith('.md') ? [path] : [];
+    });
   }
-  return names
-    .filter((n) => n.endsWith('.md'))
-    .sort()
-    .map((n) => `src/content/${collection}/${n}`);
+  return walk(`src/content/${collection}`).sort();
 }
 
 /** The same entries serve both locales (products and makers are one file each). */
