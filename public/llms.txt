@@ -9,6 +9,7 @@
 - [Sweet Enough](https://www.acornjuice.com/products/sweet-enough/): Minimal home-screen widget for iOS and Android that shows your current blood glucose reading at a glance.
 - [GitHub Download Counter](https://www.acornjuice.com/products/github-counter/): Android home-screen widget that shows the total download count of any public GitHub repository's releases.
 - [VR Fun Feria](https://www.acornjuice.com/products/vr-fun-feria/): A whole funfair played with bare hands on Meta Quest. Available on the Meta Horizon Store.
+- [Tartalo: Smash Through the Ages](https://www.acornjuice.com/products/tartalo/): VR game for Meta Quest where you are the one-eyed giant of Basque mythology, facing tiny armies across ten eras. Coming soon.
 - [All products (index)](https://www.acornjuice.com/products/): Full product catalogue.
 
 ## Articles
@@ -41,6 +42,7 @@
 - [Sweet Enough](https://www.acornjuice.com/es/productos/sweet-enough/): Widget para pantalla de inicio con tu glucosa actual (iOS y Android).
 - [Contador de descargas de GitHub](https://www.acornjuice.com/es/productos/contador-github/): Widget Android con el total de descargas de un repositorio público.
 - [VR Fun Feria](https://www.acornjuice.com/es/productos/vr-fun-feria/): Una feria entera que se juega con las manos en Meta Quest. Disponible en la Meta Horizon Store.
+- [Tartalo: Smash Through the Ages](https://www.acornjuice.com/es/productos/tartalo/): Juego de realidad virtual para Meta Quest en el que eres el gigante de un ojo de la mitología vasca frente a ejércitos diminutos, en diez eras. Próximamente.
 - [Artículos](https://www.acornjuice.com/es/articulos/): Artículos sobre regulación, cadena de suministro, infraestructura e IA aplicada.
 - [Notificar vulnerabilidades bajo el CRA](https://www.acornjuice.com/es/articulos/cra-notificacion-vulnerabilidades/): Qué obliga el Cyber Resilience Act desde septiembre de 2026, a quién alcanza y con qué plazos.
 - [Lo que cuesta una reunión](https://www.acornjuice.com/es/articulos/coste-reuniones/): Cuánto cuesta una reunión de una hora en una empresa TIC española, calculado con datos públicos, y por qué la comunicación asíncrona hace innecesarias la mayoría de las reuniones de alineamiento.

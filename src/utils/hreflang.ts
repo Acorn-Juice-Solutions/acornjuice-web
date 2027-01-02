@@ -28,6 +28,7 @@ export const STATIC_PAGE_PAIRS: readonly PagePair[] = [
   { en: '/products/sweet-enough/', es: '/es/productos/sweet-enough/' },
   { en: '/products/github-counter/', es: '/es/productos/contador-github/' },
   { en: '/products/vr-fun-feria/', es: '/es/productos/vr-fun-feria/' },
+  { en: '/products/tartalo/', es: '/es/productos/tartalo/' },
   { en: '/articles/', es: '/es/articulos/' },
   { en: '/privacy/', es: '/es/privacidad/' },
   {
