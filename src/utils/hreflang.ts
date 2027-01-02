@@ -34,6 +34,7 @@ export const STATIC_PAGE_PAIRS: readonly PagePair[] = [
     en: '/privacy/vr-fun-feria/',
     es: '/es/privacidad/vr-fun-feria/',
   },
+  { en: '/privacy/tartalo/', es: '/es/privacidad/tartalo/' },
   { en: '/cookies/', es: '/es/cookies/' },
   { en: '/legal/', es: '/es/aviso-legal/' },
   { en: '/thanks/', es: '/es/gracias/', noindex: true },
